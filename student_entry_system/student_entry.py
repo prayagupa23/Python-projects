@@ -13,8 +13,9 @@ def StudentDetails():
         print("1. Display Student Details\n2. Exit")
         choice = int(input("Enter a choice: "))
         if choice == 1:
+            print("Student Details: ")
             print(stud_record)
-            print("Do you want to keep adding student details? (y/n): ")
+            print("\nDo you want to keep adding student details? (y/n): ")
             choice2 = str(input("Enter your choice: "))
             if choice2 == 'y':
                 StudentDetails()
